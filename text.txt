@@ -1,1 +1,1 @@
-<a href="itms-services://?action=download-manifest&url=https://delta.bz/manifest.plist" target="_blank">itms-services://?action=download-manifest&url=https://delta.bz/manifest.plist</a>
+itms-services://?action=download-manifest&url=https://delta.bz/manifest.plist
